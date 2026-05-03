@@ -1,10 +1,16 @@
 {
     "Format": "2.7.0",
     "Changes": [
+        // cursed? yes. does it work? yes.
         {
             "Action": "Load",
             "Target": "Mods/{{ModID}}/dialogue",
-            "FromFile": "assets/keys.json"
+            "FromFile": "assets/blank.json"
+        },
+        {
+            "Action": "EditData",
+            "Target": "Mods/{{ModID}}/dialogue",
+            "Entries": {"reject": "{{i18n:reject}}"}
         },
         {
             "Action": "EditData",
