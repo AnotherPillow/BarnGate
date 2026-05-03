@@ -1,0 +1,16 @@
+{
+    "Name": "BarnGate",
+    "Author": "Pillow",
+    "Version": "1.0.0",
+    "Description": "Spouses will only marry the player if they have a sufficiently large barn",
+    "UniqueID": "Pillow.BarnGate",
+    "UpdateKeys": [],
+    "ContentPackFor": {
+        "UniqueID": "Pathoschild.ContentPatcher"
+    },
+    "Dependencies": [
+        {
+          "UniqueID": "Pillow.SpousesHaveStandards"
+        }
+    ]
+}

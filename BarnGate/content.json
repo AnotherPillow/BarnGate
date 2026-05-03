@@ -1,0 +1,20 @@
+{
+    "Format": "2.7.0",
+    "Changes": [
+        {
+            "Action": "Load",
+            "Target": "Mods/{{ModID}}/dialogue",
+            "FromFile": "assets/keys.json"
+        },
+        {
+            "Action": "EditData",
+            "Target": "Mods/Pillow.SpousesHaveStandards/Standards",
+            "Entries": {
+                "*": {
+                    "Query": "BUILDINGS_CONSTRUCTED All \"Barn\" 1",
+                    "RejectionDialogueKey": "Mods\\{{ModID}}\\dialogue:reject"
+                }
+            }
+        }
+    ]
+}
