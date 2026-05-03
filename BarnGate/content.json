@@ -11,7 +11,7 @@
             "Target": "Mods/Pillow.SpousesHaveStandards/Standards",
             "Entries": {
                 "*": {
-                    "Query": "BUILDINGS_CONSTRUCTED All \"Barn\" 1",
+                    "Query": "BUILDINGS_CONSTRUCTED All \"Deluxe Barn\" 1",
                     "RejectionDialogueKey": "Mods\\{{ModID}}\\dialogue:reject"
                 }
             }
