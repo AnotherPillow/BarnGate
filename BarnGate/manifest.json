@@ -4,7 +4,7 @@
     "Version": "1.0.0",
     "Description": "Spouses will only marry the player if they have a sufficiently large barn",
     "UniqueID": "Pillow.BarnGate",
-    "UpdateKeys": [],
+    "UpdateKeys": ["Nexus:45773"],
     "ContentPackFor": {
         "UniqueID": "Pathoschild.ContentPatcher"
     },
